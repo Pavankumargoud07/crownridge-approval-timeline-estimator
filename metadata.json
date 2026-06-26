@@ -1,0 +1,6 @@
+{
+  "name": "Crownridge LLP",
+  "description": "AI Regulatory Approval Timeline Estimator - Leverage advanced predictive intelligence to analyze global approval timelines, model risk mitigation, and guide legal strategy for complex infrastructure projects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
